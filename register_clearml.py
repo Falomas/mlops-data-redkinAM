@@ -12,6 +12,7 @@ import sys
 from pathlib import Path
 
 from clearml import OutputModel, Task
+from clearml.backend_api.session.session import Session
 
 
 PROJECT = "MIIT/MLOps/practice_4/redkinAM"
@@ -88,9 +89,12 @@ def main() -> None:
     output_model.set_metadata("mlflow_run_id", summary["run_id"], v_type="str")
     output_model.set_metadata("dataset_id", summary["dataset_id"], v_type="str")
     output_model.set_metadata("dataset_sha256", summary["dataset_sha256"], v_type="str")
+    # Адрес хранилища берётся из локальной конфигурации, ключи в код не попадают
     output_model.update_weights(
         weights_filename=str(model_path),
+        upload_uri=Session.get_files_server_host(),
         auto_delete_file=False,
+        async_enable=False,
     )
     # Публикуем только после локальной проверки предсказаний
     output_model.publish()

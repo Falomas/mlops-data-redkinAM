@@ -1,0 +1,22 @@
+{
+  "run_id": "80a670870e184bfd9104f5aa88817409",
+  "model_uri": "runs:/80a670870e184bfd9104f5aa88817409/model",
+  "model_family": "random_forest",
+  "accepts_original_columns": true,
+  "predictions_match": true,
+  "signature_present": true,
+  "input_example_logged": true,
+  "required_params_present": true,
+  "required_metrics_present": true,
+  "required_tags_present": true,
+  "missing_params": [],
+  "missing_metrics": [],
+  "missing_tags": [],
+  "checked_rows": 36,
+  "experiment_id": "1",
+  "experiment_name": "miit-mlops-practice-4-redkinAM",
+  "dataset_id": "6cae7ef77c2f4ae6942c32f406d9ecdd",
+  "dataset_sha256": "38860ba04ace4d402242340bcf40be4bd6f4ebde9144a3dc89dc12c20f7f8e60",
+  "tracking_uri": "http://127.0.0.1:8080",
+  "session_id": "4da259c7c00d45a7af57a45c20c0760f"
+}
