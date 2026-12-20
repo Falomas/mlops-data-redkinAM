@@ -11,6 +11,10 @@ pandas = "^2.2"
 scikit-learn = "^1.5"
 dvc = "^3.55"
 clearml = "^1.16"
+# Зависимости практики 4: эксперименты и графики
+mlflow = ">=3.0,<4"
+joblib = ">=1.4,<2"
+matplotlib = ">=3.9,<4"
 
 [build-system]
 requires = ["poetry-core"]

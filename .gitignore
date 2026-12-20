@@ -5,3 +5,11 @@ clearml_ids.txt
 .venv/
 __pycache__/
 
+# Локальные файлы MLflow и промежуточные артефакты не сдаём
+mlflow.db
+mlflow_backend/
+mlflow_artifacts/
+mlruns/
+artifacts/
+.pytest_cache/
+
